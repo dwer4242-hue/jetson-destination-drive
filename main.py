@@ -1,3 +1,4 @@
+# GitHub 코드 수정 및 재업로드 실습
 """Git 실습용 프로젝트 안내. 실행해도 카메라나 모터를 열지 않습니다."""
 import sys
 from pathlib import Path
