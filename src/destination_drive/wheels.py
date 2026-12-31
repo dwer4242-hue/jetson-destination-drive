@@ -60,7 +60,7 @@ def worker(pipe):
                 call(pair.stop)
                 on = False
             else:
-                if any(type(x)!=int or not 0<x<=50 for x in (l,r)):
+                if any(type(x)!=int or not 0<x<=60 for x in (l,r)):
                     raise ValueError('invalid wheel speed')
                 if not math.isfinite(stamp) or not 0<=now-stamp<MAX_AGE:
                     raise TimeoutError('STALE COMMAND')

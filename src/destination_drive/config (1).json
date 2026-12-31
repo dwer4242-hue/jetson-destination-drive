@@ -1,0 +1,36 @@
+{
+  "camera_index": 0,
+  "base": 43,
+  "max_speed": 60,
+  "inner_min": 20,
+  "steer_gain": 38,
+  "steer_limit": 22,
+  "axis_x": 0.5,
+  "road_value": 150,
+  "yellow_min": [
+    14,
+    48,
+    85
+  ],
+  "yellow_max": [
+    43,
+    255,
+    255
+  ],
+  "near_y": 0.91,
+  "look_y": 0.76,
+  "look_mix": 0.22,
+  "road_cm": 0,
+  "wheels_cm": 0,
+  "margin_cm": 1.0,
+  "junction_y": 0.54,
+  "front_y": 0.36,
+  "turn_timeout": 5.0,
+  "exit_frames": 4,
+  "stop_similarity": 0.58,
+  "stop_width": 0.085,
+  "stop_axis_limit": 0.29,
+  "stop_votes": 2,
+  "map_rate": 40.0,
+  "t_frames": 2
+}
